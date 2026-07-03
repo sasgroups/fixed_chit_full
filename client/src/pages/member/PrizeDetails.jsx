@@ -35,19 +35,19 @@ export default function PrizeDetails() {
       
       <div className="bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 rounded-3xl p-1 shadow-xl">
         <div className="bg-white rounded-[23px] overflow-hidden">
-          <div className="bg-gradient-to-r from-indigo-50 to-purple-50 p-8 border-b border-gray-100">
-            <div className="flex items-center justify-between">
+          <div className="bg-gradient-to-r from-indigo-50 to-purple-50 p-6 sm:p-8 border-b border-gray-100">
+            <div className="flex items-center justify-between gap-4">
               <div>
-                <p className="text-sm font-semibold uppercase tracking-wider text-indigo-600 mb-1">Total Prize Won</p>
-                <h3 className="text-5xl font-black text-gray-900">₹{prizeInfo.membership?.prizedAmount?.toLocaleString()}</h3>
+                <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-indigo-600 mb-1">Total Prize Won</p>
+                <h3 className="text-3xl sm:text-5xl font-black text-gray-900">₹{prizeInfo.membership?.prizedAmount?.toLocaleString()}</h3>
               </div>
-              <div className="w-16 h-16 bg-white rounded-full shadow-md flex items-center justify-center">
-                <CurrencyRupeeIcon className="w-8 h-8 text-green-500" />
+              <div className="w-12 h-12 sm:w-16 sm:h-16 bg-white rounded-full shadow-md flex items-center justify-center flex-shrink-0">
+                <CurrencyRupeeIcon className="w-6 h-6 sm:w-8 sm:h-8 text-green-500" />
               </div>
             </div>
           </div>
           
-          <div className="p-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="flex items-start space-x-4">
               <div className="bg-blue-50 p-3 rounded-xl text-blue-600">
                 <CalendarIcon className="w-6 h-6" />

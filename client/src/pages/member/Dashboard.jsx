@@ -13,13 +13,13 @@ export default function MemberDashboard() {
 
   return (
     <div className="max-w-7xl mx-auto space-y-6">
-      <div className="bg-gradient-to-r from-gray-900 to-black rounded-3xl p-8 text-white shadow-2xl relative overflow-hidden">
+      <div className="bg-gradient-to-r from-gray-900 to-black rounded-3xl p-6 sm:p-8 text-white shadow-2xl relative overflow-hidden">
         <div className="absolute top-0 right-0 -mr-8 -mt-8 w-64 h-64 bg-yellow-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
         <div className="relative z-10">
-          <h2 className="text-4xl font-extrabold tracking-tight mb-2">
+          <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight mb-2">
             Welcome back, <span className="text-yellow-400">{user?.name}</span> 👋
           </h2>
-          <p className="text-gray-400 text-lg">Here's an overview of your active chits and progress.</p>
+          <p className="text-gray-400 text-sm sm:text-lg">Here's an overview of your active chits and progress.</p>
         </div>
       </div>
 

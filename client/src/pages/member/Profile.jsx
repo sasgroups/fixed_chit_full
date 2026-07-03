@@ -19,7 +19,7 @@ export default function Profile() {
     <div className="max-w-4xl mx-auto space-y-6">
       <div className="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
         <div className="h-32 bg-gradient-to-r from-gray-900 to-black"></div>
-        <div className="px-8 pb-8">
+        <div className="px-4 pb-6 sm:px-8 sm:pb-8">
           <div className="relative flex justify-between items-end -mt-16 mb-8">
             <div className="bg-white p-2 rounded-full shadow-lg">
               <div className="w-24 h-24 bg-gradient-to-tr from-yellow-400 to-yellow-200 rounded-full flex items-center justify-center text-3xl font-bold text-gray-900">
